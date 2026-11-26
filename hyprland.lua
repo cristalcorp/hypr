@@ -385,6 +385,13 @@ hl.window_rule({
     workspace = "4 silent",
 })
 
+-- Obsidian opens a 2nd vault window (Hermes) after the exec rule has placed the first one: send it to ws 3 too
+hl.window_rule({
+    name      = "obsidian-hermes-on-workspace-3",
+    match     = { class = "^md\\.obsidian\\.Obsidian$", initial_title = "^Hermes - Obsidian.*$" },
+    workspace = "3 silent",
+})
+
 -- Hyprland-run windowrule
 hl.window_rule({
     name  = "move-hyprland-run",
