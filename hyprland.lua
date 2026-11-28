@@ -395,6 +395,18 @@ hl.window_rule({
     workspace = "3 silent",
 })
 
+-- Hookshot (Ocarina of Time): the game and its launcher (Tk window "Hookshot") on ws 5
+hl.window_rule({
+    name      = "hookshot-on-workspace-5",
+    match     = { class = "^io\\.github\\.NotRexed\\.Hookshot$" },
+    workspace = "5",
+})
+hl.window_rule({
+    name      = "hookshot-launcher-on-workspace-5",
+    match     = { class = "^Tk$", title = "^Hookshot$" },
+    workspace = "5",
+})
+
 -- Hyprland-run windowrule
 hl.window_rule({
     name  = "move-hyprland-run",
