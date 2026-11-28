@@ -210,6 +210,9 @@ hl.config({
     cursor = {
         inactive_timeout = 5,                 -- hide cursor after 5 s idle (OLED care)
     },
+    render = {
+        cm_auto_hdr = 0,                      -- monitor is always HDR (D-029); 1 dropped HDR on fullscreen (SolidCraft, Hookshot)
+    },
 })
 
 
